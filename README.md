@@ -1,2 +1,6 @@
 # awesome-one-ring-rpg
-An awesome list of awesome One Ring RPG projects
+
+A categorized collection of high-quality [One Ring RPG](https://freeleaguepublishing.com/games/the-one-ring/) projects, tools and resources.
+
+_Disclosure: This list may contain affiliate links, and the list creator will receive a commission for purchases
+made by you on those sites when using these links_
